@@ -1,0 +1,6 @@
+.env
+*.8xp
+*.8xg
+*.8xl
+.claude/
+.idea/
