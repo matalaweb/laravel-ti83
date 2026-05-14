@@ -1,0 +1,30 @@
+{
+  "name": "laravel/ti83",
+  "description": "The PHP framework for web artisans. If it runs Doom, it runs Laravel.",
+  "type": "group",
+  "require": {
+    "ti/83-plus": "os-1.19",
+    "zilog/z80": "6mhz",
+    "laravel/lists": "^1.18",
+    "laravel/output": "^1.18",
+    "laravel/sanctum": "^4.0",
+    "link-cable": "2.5mm",
+    "math-class": "*"
+  },
+  "require-dev": {
+    "drug-wars": "*",
+    "phoenix": "*"
+  },
+  "conflict": {
+    "lowercase": "*",
+    "clock": "*",
+    "list/7": "*",
+    "program-name/9": "*"
+  },
+  "scripts": {
+    "post-group-require": "do not unplug for 24 minutes",
+    "post-group-remove": "2:Overwrite, 999 times"
+  },
+  "transfer-minutes": 24,
+  "minimum-stability": "confiscated"
+}
