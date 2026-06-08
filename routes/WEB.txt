@@ -1,0 +1,7 @@
+:"ROUTES/WEB. A ROUTE IS A LBL. A REQUEST IS A GOTO.
+Input "GET ",Str9
+If Str9="/":Goto A
+If Str9="/UP":Goto U
+Disp "ERR:UNDEFINED":Stop
+Lbl A:prgmWELCCTRL:Stop
+Lbl U:Disp "OK":Stop
