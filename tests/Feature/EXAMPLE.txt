@@ -1,0 +1,11 @@
+:"TESTS/FEATURE/EXAMPLE. DONE MEANS PASS. ERR: MEANS 2:GOTO.
+prgmWELCCTRL
+If Str1="WELCOME":Then
+Disp "PASS
+Else
+Disp "ERR:ASSERT
+Stop
+End
+dim(L1)=dim(L2
+If Ans:Disp "PASS
+If not(Ans:Disp "ERR:DIM MISMATCH
