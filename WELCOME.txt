@@ -1,0 +1,10 @@
+ClrHome
+Output(1,1,"LARAVEL TI-83
+Output(3,1,"THE PHP FRAME-
+Output(4,1,"WORK FOR WEB
+Output(5,1,"ARTISANS. NOW
+Output(6,1,"IN 96X64.
+Output(8,1,"PRESS ENTER
+Pause
+ClrHome
+Disp "DONE
