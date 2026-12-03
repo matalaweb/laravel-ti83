@@ -8,7 +8,7 @@ Laravel TI-83 is a port of the Laravel framework to the TI-83 Plus graphing calc
 
 > The landing page is at [docs/index.html](docs/index.html). Press any key.
 
-> **Disclaimer:** This is a parody project by [ParableSoft](https://parablesoft.com). It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. It is also not affiliated with Texas Instruments, id Software, or your math teacher. Nothing here works, by design. The TI-BASIC is real.
+> **Disclaimer:** This is a parody project. It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. It is also not affiliated with Texas Instruments, id Software, or your math teacher. Nothing here works, by design. The TI-BASIC is real.
 
 ## Requirements
 
@@ -181,9 +181,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must be written in TI-BASI
 ## License
 
 MIT. Texas Instruments owns the calculator, id Software owns Doom, and your school owns the calculator if you get caught.
-
-## About ParableSoft
-
-Laravel TI-83 is a joke. ParableSoft is not. We build CPQ, manufacturing, CRM, and AI workflow software for manufacturers, distributors, and dealers of highly configurable products, as our own SaaS platforms, licensable core technology, or fully custom solutions. We invest the time to understand your business before we write a single line of code, and we write it on screens with more than 96 pixels across.
-
-If you need software built, get in touch at [hello@parablesoft.com](mailto:hello@parablesoft.com) or [parablesoft.com](https://parablesoft.com).
